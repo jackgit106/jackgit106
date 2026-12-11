@@ -27,7 +27,7 @@ I enjoy exploring datasets, identifying trends, solving business problems, and c
 ## 😂 Daily Data Joke
 
 <!-- DAILY_JOKE_START -->
-> Why did the analyst go broke? They kept spending all their time on the data. 💸
+> My dataset and I have a lot in common... We're both full of issues. 😅
 <!-- DAILY_JOKE_END -->
 
 
