@@ -27,7 +27,7 @@ I enjoy exploring datasets, identifying trends, solving business problems, and c
 ## 😂 Daily Data Joke
 
 <!-- DAILY_JOKE_START -->
-> My dataset and I have a lot in common... We're both full of issues. 😅
+> SQL and I have a great relationship... It's based on strong joins. ❤️
 <!-- DAILY_JOKE_END -->
 
 
